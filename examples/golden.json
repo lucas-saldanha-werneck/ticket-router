@@ -1,0 +1,282 @@
+[
+ {
+  "id": "EX-001",
+  "queue": "dlp",
+  "title": "Alerta de DLP: CPF de clientes em anexo de email",
+  "body": "Usuário enviou planilha com CPF para email externo.",
+  "example": true
+ },
+ {
+  "id": "EX-002",
+  "queue": "dlp",
+  "title": "Pen drive bloqueado, preciso copiar arquivo",
+  "body": "USB bloqueado pela política de dados.",
+  "example": true
+ },
+ {
+  "id": "EX-003",
+  "queue": "dlp",
+  "title": "Possível vazamento de dados sensíveis no Drive",
+  "body": "Documento confidencial compartilhado com link público.",
+  "example": true
+ },
+ {
+  "id": "EX-004",
+  "queue": "dlp",
+  "title": "Regra de classificação marcou contrato como confidencial",
+  "body": "Pedido de revisão da classificação.",
+  "example": true
+ },
+ {
+  "id": "EX-005",
+  "queue": "dlp",
+  "title": "Cartão de crédito em chamado aberto por engano",
+  "body": "Dados de cartão colados no ticket.",
+  "example": true
+ },
+ {
+  "id": "EX-006",
+  "queue": "dlp",
+  "title": "Exfiltração suspeita: upload grande para nuvem pessoal",
+  "body": "Volume incomum de upload à noite.",
+  "example": true
+ },
+ {
+  "id": "EX-007",
+  "queue": "dlp",
+  "title": "Email externo retido por DLP",
+  "body": "Mensagem com anexo retida, remetente pede liberação.",
+  "example": true
+ },
+ {
+  "id": "EX-008",
+  "queue": "dlp",
+  "title": "Dúvida: como marcar documento como confidencial",
+  "body": "Sem urgência.",
+  "example": true
+ },
+ {
+  "id": "EX-009",
+  "queue": "proxy",
+  "title": "Site bloqueado pelo proxy, preciso liberar",
+  "body": "Fornecedor usa portal que cai na categoria errada.",
+  "example": true
+ },
+ {
+  "id": "EX-010",
+  "queue": "proxy",
+  "title": "Liberar site de documentação técnica",
+  "body": "URL bloqueada na categoria de navegação.",
+  "example": true
+ },
+ {
+  "id": "EX-011",
+  "queue": "proxy",
+  "title": "Erro de certificado SSL ao navegar",
+  "body": "Aparece só quando passa pelo proxy.",
+  "example": true
+ },
+ {
+  "id": "EX-012",
+  "queue": "proxy",
+  "title": "Categoria incorreta para domínio do parceiro",
+  "body": "Pedir recategorização.",
+  "example": true
+ },
+ {
+  "id": "EX-013",
+  "queue": "proxy",
+  "title": "Navegação lenta na filial",
+  "body": "Suspeita do arquivo PAC antigo.",
+  "example": true
+ },
+ {
+  "id": "EX-014",
+  "queue": "proxy",
+  "title": "Liberar acesso ao site de treinamento",
+  "body": "Curso obrigatório não abre, página bloqueada.",
+  "example": true
+ },
+ {
+  "id": "EX-015",
+  "queue": "proxy",
+  "title": "Whitelist de domínio para API de fornecedor",
+  "body": "Chamadas saindo pelo proxy falham.",
+  "example": true
+ },
+ {
+  "id": "EX-016",
+  "queue": "firewall",
+  "title": "Liberar porta 8443 entre servidor de app e banco",
+  "body": "Solicitação de regra no firewall.",
+  "example": true
+ },
+ {
+  "id": "EX-017",
+  "queue": "firewall",
+  "title": "VPN cai a cada 10 minutos",
+  "body": "Timeout de conexão para vários usuários.",
+  "example": true
+ },
+ {
+  "id": "EX-018",
+  "queue": "firewall",
+  "title": "Revisar ACL da VLAN de impressoras",
+  "body": "Segmentação precisa ser refeita.",
+  "example": true
+ },
+ {
+  "id": "EX-019",
+  "queue": "firewall",
+  "title": "Regra de NAT para novo servidor",
+  "body": "IP público precisa apontar para o servidor interno.",
+  "example": true
+ },
+ {
+  "id": "EX-020",
+  "queue": "firewall",
+  "title": "Tráfego bloqueado entre filial e matriz",
+  "body": "Suspeita de regra errada no firewall.",
+  "example": true
+ },
+ {
+  "id": "EX-021",
+  "queue": "firewall",
+  "title": "Liberar porta 22 para consultor externo",
+  "body": "Acesso temporário por IP fixo.",
+  "example": true
+ },
+ {
+  "id": "EX-022",
+  "queue": "firewall",
+  "title": "Pedido de segmentação para rede de câmeras",
+  "body": "Nova VLAN e regras de acesso.",
+  "example": true
+ },
+ {
+  "id": "EX-023",
+  "queue": "edr",
+  "title": "EDR detectou malware no notebook do financeiro",
+  "body": "Agente colocou arquivo em quarentena.",
+  "example": true
+ },
+ {
+  "id": "EX-024",
+  "queue": "edr",
+  "title": "Ransomware suspeito: isolar máquina agora",
+  "body": "Arquivos com extensão estranha.",
+  "example": true
+ },
+ {
+  "id": "EX-025",
+  "queue": "edr",
+  "title": "Processo suspeito em servidor de arquivos",
+  "body": "Detecção de comportamento anormal no endpoint.",
+  "example": true
+ },
+ {
+  "id": "EX-026",
+  "queue": "edr",
+  "title": "Antivírus desatualizado em 30 máquinas",
+  "body": "Agente sem atualização há semanas.",
+  "example": true
+ },
+ {
+  "id": "EX-027",
+  "queue": "edr",
+  "title": "Notebook infectado após abrir anexo",
+  "body": "Hash do arquivo já está na base de ameaças.",
+  "example": true
+ },
+ {
+  "id": "EX-028",
+  "queue": "edr",
+  "title": "Agente do endpoint consumindo CPU",
+  "body": "Máquina lenta desde ontem.",
+  "example": true
+ },
+ {
+  "id": "EX-029",
+  "queue": "edr",
+  "title": "Falso positivo do EDR em ferramenta interna",
+  "body": "Pedir exclusão por hash.",
+  "example": true
+ },
+ {
+  "id": "EX-030",
+  "queue": "other",
+  "title": "Resetar senha do sistema de RH",
+  "body": "Usuário esqueceu a senha.",
+  "example": true
+ },
+ {
+  "id": "EX-031",
+  "queue": "other",
+  "title": "Pedido de novo monitor",
+  "body": "Compra de equipamento.",
+  "example": true
+ },
+ {
+  "id": "EX-032",
+  "queue": "other",
+  "title": "Ajuda para configurar impressora",
+  "body": "Impressora do 3º andar não aparece.",
+  "example": true
+ },
+ {
+  "id": "EX-033",
+  "queue": "other",
+  "title": "Acesso ao SharePoint do projeto",
+  "body": "Pedido de permissão.",
+  "example": true
+ },
+ {
+  "id": "EX-034",
+  "queue": "other",
+  "title": "Dúvida sobre política de home office",
+  "body": "Pergunta ao RH.",
+  "example": true
+ },
+ {
+  "id": "EX-035",
+  "queue": "other",
+  "title": "Quando acontece a próxima janela de manutenção?",
+  "body": "Pergunta geral.",
+  "example": true
+ },
+ {
+  "id": "EX-036",
+  "queue": "dlp",
+  "title": "Upload bloqueado no proxy: arquivo com dados de clientes",
+  "body": "Bloqueio veio da regra de dados sensíveis, não da categoria do site.",
+  "example": true
+ },
+ {
+  "id": "EX-037",
+  "queue": "proxy",
+  "title": "Site de partilha de arquivos bloqueado",
+  "body": "Usuário quer enviar arquivo ao cliente, URL na categoria de armazenamento.",
+  "example": true
+ },
+ {
+  "id": "EX-038",
+  "queue": "firewall",
+  "title": "VPN bloqueada após alerta do antivírus",
+  "body": "Regra de VPN no firewall foi alterada pelo time de rede.",
+  "example": true
+ },
+ {
+  "id": "EX-039",
+  "queue": "edr",
+  "title": "Isolamento de máquina derrubou a VPN",
+  "body": "Notebook isolado pelo EDR perdeu a conexão com a rede.",
+  "example": true
+ },
+ {
+  "id": "EX-040",
+  "queue": "other",
+  "title": "Quero entender como funciona DLP",
+  "body": "Curiosidade, para um treinamento interno.",
+  "example": true
+ }
+]
